@@ -1,0 +1,390 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.auto {
+    background-color: black;
+    height: 40px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 26px;
+}
+
+.auto i {
+    padding: 50px;
+}
+
+.auto p {
+    color: white;
+    text-align: center;
+    padding: 10px;
+
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    height: 70px;
+    background-color: white;
+    /* justify-content: space-around; */
+    padding: 20px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul a {
+    text-decoration: none;
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 26px;
+    color: black;
+}
+
+nav ul a:hover {
+    color: rgb(150, 51, 51);
+    /* text-decoration: underline; */
+    border-bottom: 2px solid rgb(150, 51, 51);
+}
+
+nav ul i {
+    font-size: small;
+}
+
+nav ul i:hover {
+    color: rgb(150, 51, 51);
+}
+
+.ham {
+    display: none;
+    font-size: 30px;
+}
+
+.amerce {
+    margin: auto;
+    /* height: 50px; */
+    /* width: 30px; */
+}
+
+.usa {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.usa img {
+    width: 20px;
+    height: 15px;
+}
+
+.usa p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 26px;
+    color: black;
+}
+
+.usa i {
+    font-size: small;
+}
+
+.english p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 26px;
+    color: black;
+}
+
+.right {
+    border-right: 1px solid black;
+    padding: 0.9rem;
+    margin: 0.5rem;
+}
+
+.icon {
+    gap: 20px;
+    display: flex;
+}
+
+.icon i:hover {
+    color: rgb(150, 51, 51);
+}
+
+.woman {
+    background-image: url(https://tfamerce.vercel.app/assets/images/slider/slider-1.jpg);
+    /* background-size: contain; */
+    background-repeat: no-repeat;
+    /* width: 100%; */
+    height: 700px;
+}
+
+.dis {
+    text-align: center;
+    padding: 15%;
+}
+
+.woman p {
+    /* margin-top: 30px; */
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    color: rgb(255, 255, 255);
+}
+
+.woman h1 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 65px;
+    font-weight: 500;
+    line-height: 88px;
+    color: rgb(255, 255, 255);
+}
+
+.woman button {
+    margin-top: 30px;
+    border: none;
+    background-color: white;
+    color: black;
+    border-radius: 30px;
+    width: 150px;
+    height: 50px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 26px;
+    /* color: rgb(96, 96, 96); */
+}
+
+.woman button:hover {
+    background-color: black;
+    color: white;
+}
+
+.shop {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.shop h1 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 48px;
+    color: rgb(16, 16, 16);
+}
+
+.shop p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    color: rgb(105, 110, 115);
+}
+
+.imagess {
+    display: flex;
+    gap: 50px;
+    padding: 20px;
+}
+
+.girl {
+    border-radius: 50%;
+}
+
+.imagess a {
+    font-family: "DM Sans", sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 30px;
+    color: black;
+    text-decoration: none;
+}
+
+.imagess a:hover {
+    color: rgb(150, 51, 51);
+    border-bottom: 3px solid rgb(150, 51, 51);
+}
+
+.girly1 {
+    text-align: center;
+}
+
+.girly2 {
+    text-align: center;
+}
+
+.girly3 {
+    text-align: center;
+}
+
+.girly4 {
+    text-align: center;
+}
+
+.girly5 {
+    text-align: center;
+}
+
+.girly6 {
+    text-align: center;
+}
+
+footer {
+    display: flex;
+    gap: 30px;
+    justify-content: space-evenly;
+    margin-top: 50px;
+}
+
+footer h1 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 26px;
+    color: rgb(16, 16, 16);
+}
+
+footer li {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    color: rgb(105, 110, 115);
+    list-style: none;
+}
+
+footer a {
+    text-decoration: none;
+    color: rgb(105, 110, 115);
+}
+footer a:hover{
+    color:  rgb(150, 51, 51);
+}
+.foot1 {
+    /* display: flex; */
+}
+
+.foot1 p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    color: rgb(128, 102, 106);
+}
+
+.foot1 a {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 100px;
+    line-height: 26px;
+    color: rgb(128, 102, 106);
+    text-decoration: none;
+}
+
+.foot1 .op {
+    color: rgb(220, 70, 70);
+    text-decoration: underline;
+}
+.foot1{
+    line-height: 20px;
+}
+.foot4 input{
+    width: 300px;
+    height: 50px;
+    border-radius: 25px;
+    padding: 1rem;
+}
+.foot1 .iconsss{
+    display: flex;
+    gap: 20px;
+}
+.foot1 .i{
+    font-size: 30px;
+    border: 1px solid rgb(128, 102, 106);
+    border-radius: 50%;
+    padding: 10px;
+    /* display: flex; */
+}
+.foot1 .i:hover{
+    background-color: rgb(220, 70, 70);
+    color: black;
+}
+.footer2{
+    margin-top: 70px;
+    display: flex;
+    gap: 150px;
+    justify-content: space-evenly;
+}
+/* .omo{
+    display: none;
+} */
+@media (max-width:1438px) {
+    .usa {
+        display: none;
+    }
+}
+
+@media (max-width:1200px) {
+    nav ul {
+        display: none;
+    }
+
+    .ham {
+        display: block;
+    }
+
+    .girly6 {
+        display: none;
+    }
+}
+
+@media (max-width:1350px) {
+    .girly5 {
+        display: none;
+    }
+}
+
+@media (max-width:1050px) {
+    .girly4 {
+        display: none;
+    }
+}
+
+@media (max-width:750px) {
+    .girly3 {
+        display: none;
+    }
+
+    .woman h1 {
+        font-size: 60px;
+    }
+    footer{
+        flex-direction: column;
+        /* display: none; */
+
+    }
+    /* .omo{
+        display: block;
+    } */
+    .footer2{
+        flex-direction: column;
+    }
+}
+
+@media (max-width:1500px) {
+    .woman {
+        position: static;
+        width: 100%;
+        flex-direction: column;
+    }
+}
