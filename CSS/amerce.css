@@ -125,6 +125,7 @@ nav ul i:hover {
     background-repeat: no-repeat;
     /* width: 100%; */
     height: 700px;
+    background-position: center;
 }
 
 .dis {
